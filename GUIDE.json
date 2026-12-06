@@ -1,13 +1,13 @@
 {
   "links": [
     {
-      "file": "lynds_wallpapers_installer.py",
+      "file": "lynds-wallpapers-installer.py",
       "dest": "/usr/bin",
       "name": "lynds-wallpapers-installer",
       "executable": true
     },
     {
-      "file": "lynds_wallpapers_installer.py",
+      "file": "lynds-wallpapers-installer.py",
       "dest": "/usr/bin",
       "name": "lynds-wallpapers",
       "executable": true
