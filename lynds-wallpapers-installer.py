@@ -368,7 +368,7 @@ class LyndsExecutive(tk.Tk):
         # Indicador sutil de modo (sin rutas)
         self.lbl_title_top = tk.Label(
             self.top_frame,
-            text=f"Fondos de pantalla libres  ·  modo {DE_LABEL}",
+            text=f"Fondos de pantalla libres  ·  Modo {DE_LABEL}",
             fg=self.c_neon_dim, bg=self.c_bg,
             font=("Courier", 9, "bold"))
         self.lbl_title_top.pack(anchor="nw", side="left", expand=True)
